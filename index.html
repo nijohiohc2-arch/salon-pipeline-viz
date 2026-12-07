@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon Pipeline Loop - AI-Driven Growth Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0f;
+  --surface:#14141c;
+  --card:#1c1c28;
+  --accent:#00f5c8;
+  --accent2:#7c5cff;
+  --accent3:#ff6b6b;
+  --gold:#ffd166;
+  --text:#e8e8f0;
+  --muted:#8a8a9a;
+  --border:#2a2a3a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;padding:2rem}
+.hero::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(0,245,200,.08),transparent 70%);top:-200px;left:50%;transform:translateX(-50%);animation:pulse 8s infinite}
+@keyframes pulse{0%,100%{opacity:.5;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.1)}}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,6vw,4.5rem);font-weight:700;line-height:1.1;margin-bottom:1rem;background:linear-gradient(135deg,var(--text),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .sub{font-size:clamp(1rem,2.5vw,1.4rem);color:var(--muted);max-width:700px;margin-bottom:2rem;font-weight:300}
+.badge{display:inline-block;padding:.4rem 1.2rem;border:1px solid var(--accent);border-radius:100px;color:var(--accent);font-size:.85rem;font-weight:500;letter-spacing:2px;margin-bottom:2rem;animation:fadeIn 2s}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.loop-container{max-width:1200px;margin:0 auto;padding:4rem 2rem}
+.section-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,4vw,2.5rem);font-weight:600;text-align:center;margin-bottom:3rem}
+.section-title span{color:var(--accent)}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;position:relative}
+.stage{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:2rem;position:relative;transition:all .4s cubic-bezier(.4,0,.2,1);cursor:pointer}
+.stage:hover{transform:translateY(-8px);border-color:var(--accent);box-shadow:0 20px 60px rgba(0,245,200,.1)}
+.stage-num{font-family:'Space Grotesk',sans-serif;font-size:3rem;font-weight:700;color:var(--accent);opacity:.3;position:absolute;top:1rem;right:1.5rem}
+.stage h3{font-family:'Space Grotesk',sans-serif;font-size:1.3rem;font-weight:600;margin-bottom:.8rem}
+.stage p{color:var(--muted);font-size:.95rem;line-height:1.6}
+.stage .icon{font-size:2rem;margin-bottom:1rem;display:block}
+.arrow{position:absolute;font-size:1.5rem;color:var(--accent);animation:arrowMove 2s infinite}
+@keyframes arrowMove{0%,100%{transform:translateX(0);opacity:.5}50%{transform:translateX(10px);opacity:1}}
+.feedback-loop{text-align:center;margin:3rem 0;padding:2rem;background:linear-gradient(135deg,rgba(124,92,255,.1),rgba(0,245,200,.1));border-radius:16px;border:1px dashed var(--accent2)}
+.feedback-loop h4{font-family:'Space Grotesk',sans-serif;color:var(--accent2);font-size:1.2rem;margin-bottom:.5rem}
+.feedback-loop p{color:var(--muted);font-size:.9rem}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin-top:3rem}
+.insight{background:var(--surface);border-radius:12px;padding:1.5rem;border-left:3px solid var(--gold)}
+.insight h5{font-family:'Space Grotesk',sans-serif;color:var(--gold);font-size:1rem;margin-bottom:.5rem}
+.insight p{color:var(--muted);font-size:.85rem;line-height:1.5}
+.cta{text-align:center;padding:5rem 2rem;background:linear-gradient(180deg,var(--bg),var(--surface))}
+.cta h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,4vw,2.5rem);margin-bottom:1rem}
+.cta p{color:var(--muted);max-width:600px;margin:0 auto 2rem}
+.btn{display:inline-block;padding:1rem 2.5rem;background:var(--accent);color:var(--bg);font-family:'Space Grotesk',sans-serif;font-weight:600;border-radius:100px;text-decoration:none;transition:all .3s;font-size:1rem}
+.btn:hover{transform:scale(1.05);box-shadow:0 10px 40px rgba(0,245,200,.3)}
+.footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem}
+@media(max-width:768px){.stages{grid-template-columns:1fr}.stage{padding:1.5rem}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">AI GROWTH ENGINE</div>
+  <h1>살롱 파이프라인<br>성장 루프</h1>
+  <p class="sub">리뷰 하나에서 시작해서 고객 데이터로 끝나는, 끊기지 않는 다섯 단계 순환 구조. 사람이 만드는 게 아니라 시스템이 굴러가게 설계한다.</p>
+</div>
+
+<div class="loop-container">
+  <h2 class="section-title">다섯 단계, <span>하나의 루프</span></h2>
+  <div class="stages">
+    <div class="stage">
+      <span class="stage-num">01</span>
+      <span class="icon">📸</span>
+      <h3>입력 (Input)</h3>
+      <p>미용실 사진 한 장, 고객 한마디, 예약 정보. 원천 데이터를 시스템에 흘려보낸다. 품질은 입력이 결정한다.</p>
+    </div>
+    <div class="stage">
+      <span class="stage-num">02</span>
+      <span class="icon">⚙️</span>
+      <h3>변환 (Transform)</h3>
+      <p>리뷰 오토 제너레이터가 원천을 리뷰 초안과 쇼츠 시나리오로 바꾼다. 템플릿에 데이터만 갈아 끼우는 구조.</p>
+    </div>
+    <div class="stage">
+      <span class="stage-num">03</span>
+      <span class="icon">🚀</span>
+      <h3>출력 (Output)</h3>
+      <p>사장님이 검토 후 게시. 사람이 개입하는 마지막 지점. 판단은 인간, 생산은 AI.</p>
+    </div>
+    <div class="stage">
+      <span class="stage-num">04</span>
+      <span class="icon">📊</span>
+      <h3>반응 수집 (Feedback)</h3>
+      <p>조회수, 댓글, 재방문율. 시장이 직접 말하는 데이터. 여기서 루프가 닫히기 시작한다.</p>
+    </div>
+    <div class="stage">
+      <span class="stage-num">05</span>
+      <span class="icon">🧠</span>
+      <h3>학습 (Learn)</h3>
+      <p>수집된 반응이 다음 변환의 품질을 올린다. 카피가 좋아지고, 영상이 정교해지고, 타겟이 날카로워진다.</p>
+    </div>
+  </div>
+  <div class="feedback-loop">
+    <h4>↻ 순환의 핵심</h4>
+    <p>5단계의 출력이 1단계의 입력이 된다. 리뷰가 영상 되고, 영상이 고객을 데려오고, 고객 반응이 리뷰 품질을 높인다. 이 고리가 하나라도 빠지면 쌓이는 게 아니라 소모만 된다.</p>
+  </div>
+  <div class="insight-grid">
+    <div class="insight">
+      <h5>왜 파이프라인가</h5>
+      <p>RSI가 오면 속도가 승부다. 사람이 하나하나 만드는 건 절대 못 따라간다. 이미 돌고 있는 시스템만 살아남는다.</p>
+    </div>
+    <div class="insight">
+      <h5>경쟁력은 어디서</h5>
+      <p>파이프라인 자체는 복제된다. 남는 건 독점 데이터와 독점 관계. 이 년 쌓은 시니어 시장 반응 패턴은 AI가  Overnight로 못 만든다.</p>
+    </div>
+    <div class="insight">
+      <h5>선점 효과</h5>
+      <p>늦게 들어온 사람은 굳어진 시장을 따라간다. 먼저 들어간 사람은 그 데이터를 AI 학습 재료로 쓴다. 시간이 짧아질수록 선점이 커진다.</p>
+    </div>
+  </div>
+</div>
+
+<div class="cta">
+  <h2>이번 주 첫 액션</h2>
+  <p>리뷰 오토 제너레이터를 살롱 한 곳에 실제 붙여보기. 시연 하나가 전체 루프의 첫 바퀴를 돌린다.</p>
+  <a href="#" class="btn">시작하기</a>
+</div>
+
+<div class="footer">Salon Pipeline Loop · Built for the agentic era · 2026</div>
+<script>
+const stages=document.querySelectorAll('.stage');stages.forEach((s,i)=>{s.style.animationDelay=(i*.15)+'s';s.style.animation='fadeIn .6s ease both';});
+</script>
+</body>
+</html>
